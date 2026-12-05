@@ -1,0 +1,8 @@
+#!name=JDMO Hosts
+#!desc=将 4 个经 JDMO DNS 核验的 Ubisoft 旧版服务域名解析到 JDMO。
+
+[Host]
+api-ubiservices.ubi.com = 45.131.65.148
+public-ubiservices.ubi.com = 45.131.65.148
+public-ws-ubiservices.ubi.com = 45.131.65.148
+ubiservices.ubi.com = 45.131.65.148
